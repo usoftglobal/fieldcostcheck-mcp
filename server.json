@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.usoftglobal/fieldcostcheck-mcp",
+  "title": "FieldCostCheck US Field Service Software TCO Calculator MCP",
+  "description": "Compare true 12-month and 36-month all-in TCO across 12 US field service management (FSM) platforms (Jobber, Housecall Pro, ServiceTitan, Workiz, GorillaDesk, Service Fusion, ServiceM8, FieldPulse, Kickserv, Yardbook, Tradify, Markate) including card/ACH processing fees, ghost seats, and modular add-ons.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fieldcostcheck.com",
+  "repository": {
+    "url": "https://github.com/usoftglobal/fieldcostcheck-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "fieldcostcheck-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

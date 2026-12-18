@@ -1,0 +1,59 @@
+{
+  "name": "fieldcostcheck-mcp",
+  "version": "1.0.0",
+  "description": "Open-source CLI and MCP server for US field service management (FSM) software 12-month & 36-month TCO comparison across 12 audited platforms (Jobber, Housecall Pro, ServiceTitan, Workiz, GorillaDesk, Service Fusion, ServiceM8, FieldPulse, Kickserv, Yardbook, Tradify, Markate) including credit card, uncapped ACH, ghost seats, and modular add-ons. Backed by FieldCostCheck.com.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp-server.js"
+  },
+  "bin": {
+    "fieldcostcheck-mcp": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "mcpName": "io.github.usoftglobal/fieldcostcheck-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "fieldcostcheck",
+    "fsm",
+    "field-service-management",
+    "hvac-software",
+    "plumbing-software",
+    "jobber",
+    "housecall-pro",
+    "servicetitan",
+    "tco-calculator",
+    "cli"
+  ],
+  "homepage": "https://fieldcostcheck.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usoftglobal/fieldcostcheck-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usoftglobal/fieldcostcheck-mcp/issues"
+  },
+  "author": "FieldCostCheck (https://fieldcostcheck.com)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js mcp"
+  }
+}
