@@ -1,5 +1,7 @@
 # fieldcostcheck-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-usoftglobal-fieldcostcheck-mcp-6feca042/badge.svg)](https://www.tensorblock.co/mcp/servers/github-usoftglobal-fieldcostcheck-mcp-6feca042)
+
 Open-source, zero-dependency **CLI & Model Context Protocol (MCP) server** for comparing true 12-month and 36-month Total Cost of Ownership (TCO) across **12 audited US Field Service Management (FSM) platforms** for HVAC, plumbing, electrical, roofing, lawn care, pest control, cleaning, and handyman contractors.
 
 Powered by the deterministic 7-dimension TCO dataset from **[FieldCostCheck.com](https://fieldcostcheck.com/)** — including published seat buckets, ghost seats, credit card & uncapped ACH processing fees, modular add-ons (VoIP, OBD-II GPS, AI receptionist, marketing), iOS-only hardware warnings, and enterprise onboarding estimates.
